@@ -14,6 +14,8 @@ WhiteSur, Inter para el texto y JetBrains Mono para el código. Sigue al modo cl
 |---|---|
 | ![Lliphi Oscuro](capturas/oscuro.png) | ![Lliphi Claro](capturas/claro.png) |
 
+Todas las capturas del proyecto, en [docs/capturas.md](docs/capturas.md).
+
 ## Qué cambia
 
 El tema solo redefine **variables de Obsidian 1.x**, sin tocar la estructura de la interfaz; por eso convive con
