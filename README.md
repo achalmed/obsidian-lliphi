@@ -1,4 +1,8 @@
-# Lliphi para Obsidian
+---
+tipo: readme
+estado: activo
+---
+# obsidian-lliphi/ — Lliphi para Obsidian, el tema con los colores de Lliphi, el tema de KDE Plasma
 
 Tema de Obsidian con los colores de [Lliphi](https://github.com/achalmed/lliphi), el tema de KDE Plasma derivado de
 WhiteSur y Nothing: **Lliphi Oscuro** con el rojo de Nothing sobre neutros casi negros y **Lliphi Claro** con el azul de
